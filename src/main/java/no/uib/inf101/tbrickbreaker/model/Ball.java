@@ -7,7 +7,7 @@ import java.awt.geom.Ellipse2D;
  * It maintains the position, shape, and movement direction of the ball.
  */
 public class Ball {
-    private Ellipse2D.Double shape;
+    private final Ellipse2D.Double shape;
     private double xDir;
     private double yDir;
 

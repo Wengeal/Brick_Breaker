@@ -16,7 +16,8 @@ public class Grid implements IGrid {
         this.cellColors = new Color[rows][cols];
         fill(Color.PINK); // default background color
     }
-
+    
+    @Override
     public void fill(Color color) {
         for (int r = 0; r < rows; r++) {
             for (int c = 0; c < cols; c++) {
@@ -25,6 +26,7 @@ public class Grid implements IGrid {
         }
     }
 
+    @Override
     public void setCellColor(CellPosition pos, Color color) {
         if (isInBounds(pos)) {
             cellColors[pos.row()][pos.col()] = color;
